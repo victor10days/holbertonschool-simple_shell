@@ -1,6 +1,3 @@
-README.md
-markdown
-Copy code
 # hsh — Holberton School Simple Shell
 
 A lightweight UNIX command interpreter written in C for educational purposes.  
